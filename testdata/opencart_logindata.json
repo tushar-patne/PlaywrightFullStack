@@ -1,0 +1,32 @@
+[
+  {
+    "testName": "Valid login",
+    "email": "${APP_EMAIL}",
+    "password": "${APP_PASSWORD}",
+    "expected": "success"
+  },
+  {
+    "testName": "Invalid login - wrong credentials",
+    "email": "abcxyz@xyz.com",
+    "password": "abcxyz",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login - blank email",
+    "email": " ",
+    "password": "abcxyz",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login - blank password",
+    "email": "abcxyz@xyz.com",
+    "password": " ",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login - blank email and password",
+    "email": " ",
+    "password": " ",
+    "expected": "failure"
+  }
+]
